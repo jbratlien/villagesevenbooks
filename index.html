@@ -1,0 +1,151 @@
+HTML
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Village Seven Books</title>
+  <meta name="description" content="Curated vintage hardcovers, first editions, signed copies, and illustrated classics. Shop via eBay and follow on Instagram." />
+  <style>
+    :root {
+      --bg: #111110;
+      --surface: #191917;
+      --text: #f2efe9;
+      --muted: #b6b1a7;
+      --line: #2d2c29;
+      --accent: #d8b467;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 64px 24px 80px;
+    }
+    .eyebrow {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 12px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: clamp(2.2rem, 5vw, 3.4rem);
+      line-height: 1.08;
+      font-weight: 500;
+      margin: 0 0 18px;
+    }
+    .lede {
+      font-size: 1.15rem;
+      color: var(--muted);
+      max-width: 58ch;
+      margin: 0 0 28px;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 48px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 20px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      border: 1px solid var(--line);
+      color: var(--text);
+      background: var(--surface);
+    }
+    .btn.primary {
+      background: var(--accent);
+      color: #141311;
+      border-color: var(--accent);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-bottom: 48px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 18px;
+    }
+    .card h2 {
+      font-size: 1rem;
+      margin: 0 0 6px;
+      font-weight: 600;
+    }
+    .card p {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+    footer {
+      border-top: 1px solid var(--line);
+      padding-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    a { color: inherit; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="eyebrow">V7 · Curated Books</div>
+    <h1>Village Seven Books</h1>
+    <p class="lede">
+      Vintage hardcovers, first editions, signed copies, and illustrated runs—photographed
+      for the shelf and fulfilled through eBay.
+    </p>
+
+    <div class="actions">
+      <!-- Replace # with your live eBay store/profile URL -->
+      <a class="btn primary" href="https://www.ebay.com/usr/village7books" target="_blank"
+      <a class="btn" href="https://www.instagram.com/villagesevenbooks/" target="_blank" rel="noopener">@villagesevenbooks</a>
+      <a class="btn" href="mailto:villagesevenbooks@gmail.com">Email</a>
+    </div>
+
+    <section class="grid" aria-label="Shelf highlights">
+      <div class="card">
+        <h2>Sci-Fi &amp; Vintage Runs</h2>
+        <p>Jacketed Burroughs classics, series lots, and illustrated reprints in mylar.</p>
+      </div>
+      <div class="card">
+        <h2>Crime, Noir &amp; Signed</h2>
+        <p>First printings, inscriptions, and collector editions with clear condition notes.</p>
+      </div>
+      <div class="card">
+        <h2>Art, Design &amp; Ephemera</h2>
+        <p>Monographs, pre-Code collections, and provenance pieces packed for safe transit.</p>
+      </div>
+    </section>
+
+    <footer>
+      <span>© <span id="yr">2026</span> Village Seven Books</span>
+      <span><a href="mailto:villagesevenbooks@gmail.com">villagesevenbooks@gmail.com</a></span>
+    </footer>
+  </main>
+  <script>
+    document.getElementById("yr").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
